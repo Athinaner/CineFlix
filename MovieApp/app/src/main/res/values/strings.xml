@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">CineFlix</string>
+    <string name="share_movie">Share Movie</string>
+    <string name="movie_backdrop_image">Movie backdrop image</string>
+    <string name="runtime">Runtime</string>
+    <string name="cast">Cast</string>
+    <string name="reviews">Reviews</string>
+    <string name="back">Back</string>
+    <string name="movie_title">Movie Title</string>
+    <string name="movie_genre">Movie genre</string>
+    <string name="release_date">Release date</string>
+    <string name="description">Description</string>
+    <string name="cast_names">cast names</string>
+    <string name="content_description">Content description</string>
+    <string name="author">Author</string>
+    <string name="content">Content</string>
+    <string name="similar_movies">Similar Movies</string>
+    <string name="no_reviews">No reviews</string>
+    <string name="_2h_28min">2h 28min</string>
+    <string name="favorite">favorite</string>
+</resources>

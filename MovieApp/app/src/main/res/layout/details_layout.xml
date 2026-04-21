@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="250dp"
+                android:layout_marginTop="56dp">
+
+                <ImageView
+                    android:id="@+id/backdropImage"
+                    android:layout_width="match_parent"
+                    android:layout_height="340dp"
+                    android:contentDescription="@string/movie_backdrop_image"
+                    android:scaleType="centerCrop"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <ImageButton
+                    android:contentDescription="@string/share_movie"
+                    android:id="@+id/shareButton"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_gravity="bottom|end"
+                    android:layout_margin="12dp"
+                    app:tint="#000000"
+                    android:background="@drawable/circle_background"
+                    android:src="@android:drawable/ic_menu_share"/>
+            </FrameLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="15dp">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:id="@+id/movieTitle"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:text="@string/movie_title"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintEnd_toStartOf="@+id/favoriteIcon"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="@+id/favoriteIcon"/>
+
+                    <ImageView
+                        android:id="@+id/favoriteIcon"
+                        android:contentDescription="@string/favorite"
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        android:src="@drawable/ic_favorite_unselect"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="@+id/movieTitle"
+                        app:layout_constraintBottom_toBottomOf="@+id/movieTitle"/>
+
+                    <TextView
+                        android:id="@+id/movieGenre"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:text="@string/movie_genre"
+                        android:textSize="14sp"
+                        android:textColor="#AAAAAA"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/movieTitle"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        android:layout_marginTop="4dp"/>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <TextView
+                    android:id="@+id/movieDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/release_date"
+                    android:layout_marginTop="8dp"
+                    android:textColor="#B38B6D"
+                    android:textStyle="bold"/>
+
+                <RatingBar
+                    android:id="@+id/movieRating"
+                    style="@style/Widget.AppCompat.RatingBar.Small"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginBottom="10dp"
+                    android:numStars="5"
+                    android:progressBackgroundTint="#80FFFF00"
+                    android:progressTint="#FFFF00"
+                    android:stepSize="1" />
+
+                <TextView
+                    android:id="@+id/runtimeLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="15dp"
+                    android:text="@string/runtime"
+                    android:textSize="14sp"
+                    android:textColor="#08519c"
+                    android:textStyle="bold"/>
+                <TextView
+                    android:id="@+id/movieRuntime"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_2h_28min"
+                    android:layout_marginTop="4dp"
+                    android:textColor="#B38B6D"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:id="@+id/movieDescription"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/description"
+                    android:layout_marginTop="4dp"
+                    android:textSize="14sp"
+                    android:textColor="#08519c"
+                    android:textStyle="bold"/>
+                <TextView
+                    android:id="@+id/contentDescription"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/content_description"
+                    android:layout_marginTop="4dp" />
+
+                <TextView
+                    android:id="@+id/movieCast"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="@string/cast"
+                    android:textSize="14sp"
+                    android:textColor="#08519c"
+                    android:textStyle="bold" />
+                <TextView
+                    android:id="@+id/castNames"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/cast_names"
+                    android:layout_marginTop="4dp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:id="@+id/movieReviews"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="@string/reviews"
+                    android:textSize="14sp"
+                    android:textColor="#08519c"
+                    android:textStyle="bold" />
+                <TextView
+                    android:id="@+id/noReviewsText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/no_reviews"
+                    android:textColor="#AAAAAA"
+                    android:layout_marginTop="8dp"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/review1Author"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/author"
+                    android:layout_marginTop="8dp"
+                    android:textColor="#e4ac0a" />
+                <TextView
+                    android:id="@+id/review1Content"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/content"
+                    android:layout_marginTop="4dp" />
+
+                <TextView
+                    android:id="@+id/review2Author"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/author"
+                    android:layout_marginTop="8dp"
+                    android:textColor="#e4ac0a" />
+                <TextView
+                    android:id="@+id/review2Content"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/content"
+                    android:layout_marginTop="4dp" />
+
+                <TextView
+                    android:id="@+id/review3Author"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/author"
+                    android:layout_marginTop="8dp"
+                    android:textColor="#e4ac0a" />
+                <TextView
+                    android:id="@+id/review3Content"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/content"
+                    android:layout_marginTop="4dp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/similarMoviesLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginStart="15dp"
+                android:text="@string/similar_movies"
+                android:textColor="#08519c"
+                android:textStyle="bold"
+                android:textSize="14sp"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/similarMoviesRecyclerView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="16dp"
+                android:orientation="horizontal"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                android:nestedScrollingEnabled="false"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:clipToPadding="false"/>
+            <ProgressBar
+                android:id="@+id/progress_bar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                android:layout_gravity="center"/>
+        </LinearLayout>
+
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_gravity="top"
+        android:background="#FFFFFF"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:elevation="8dp">
+
+        <ImageButton
+            android:id="@+id/backButton"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/baseline_arrow_back_24"
+            android:contentDescription="@string/back"/>
+
+    </LinearLayout>
+
+</FrameLayout>
